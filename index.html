@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☁️ Atmosphere: Key Concepts & Student Master Study Guide</title>
+<script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=CqF20rzRI2tDNLCQMx1LLdre99xMGs8KY4luFi0WZBU0vazuVSJKV1-B-eFwa2ofO-O5XFLNLsqNo2OoqQtuzmBPpvdD3sRVAqfEm-2mb5r0ixWfKNfD46isP48a_MaxJwVVqQUxsNV6JIX6bDNgJMViVGfyXfqoH_r7ZYN0b43Ot84FuzB2aH9iXCqlXefGPzFSVyFEGUW-CJBxs_PBxEXR00SnKp1OprVzmbzMIBZXE1XQYhayl4BuFJute_ImjgPoX-mKTIYa-JvDFNc5mk-zc8S43rdiFZZ4rG1yIfMpJh6zI9MR5nBP_eAU3oyuy2Qf8VauiV5aDSRrMVxW8lj6Eqr7PHWOLFlQn0KSdIg" charset="UTF-8"></script><style>
+  :root {
+    --primary: #0284c7;
+    --primary-dark: #0369a1;
+    --primary-deep: #0c4a6e;
+    --sky: #38bdf8;
+    --sky-light: #e0f2fe;
+    --teal: #0d9488;
+    --amber: #f59e0b;
+    --rose: #e11d48;
+    --bg-main: #f8fafc;
+    --card-bg: #ffffff;
+    --text-dark: #0f172a;
+    --text-muted: #475569;
+    --border-color: #cbd5e1;
+    --border-radius: 14px;
+    --shadow: 0 6px 20px rgba(2, 132, 199, 0.08);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    line-height: 1.7;
+    padding: 30px 15px 90px 15px;
+  }
+
+  .container {
+    max-width: 950px;
+    margin: 0 auto;
+  }
+
+  /* Hero Header */
+  .hero-card {
+    background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 50%, #38bdf8 100%);
+    color: #ffffff;
+    padding: 35px 24px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(2, 132, 199, 0.25);
+    margin-bottom: 30px;
+  }
+
+  .hero-card h1 {
+    font-size: 2.3rem;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+
+  .hero-card p {
+    font-size: 1.05rem;
+    opacity: 0.95;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  /* Index Navigation Card */
+  .index-panel {
+    background: rgba(12, 74, 110, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    padding: 16px;
+    margin-top: 20px;
+    backdrop-filter: blur(8px);
+  }
+
+  .index-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #e0f2fe;
+    margin-bottom: 10px;
+  }
+
+  .nav-pills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nav-pills a {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.2s ease;
+  }
+
+  .nav-pills a:hover {
+    background: #ffffff;
+    color: var(--primary-dark);
+    transform: translateY(-2px);
+  }
+
+  /* Section Headings */
+  .section-heading {
+    font-size: 1.45rem;
+    color: var(--primary-deep);
+    border-bottom: 3px solid var(--sky);
+    padding-bottom: 8px;
+    margin: 38px 0 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Cards */
+  .concept-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-left: 6px solid var(--primary);
+    border-radius: var(--border-radius);
+    padding: 24px 26px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+  }
+
+  .concept-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+  }
+
+  .concept-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-deep);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .content-body {
+    font-size: 1.02rem;
+    color: var(--text-dark);
+  }
+
+  .content-body ul, .content-body ol {
+    margin: 10px 0 12px 24px;
+  }
+
+  .content-body li {
+    margin-bottom: 7px;
+  }
+
+  /* Back to Index Buttons */
+  .back-btn {
+    background: var(--sky-light);
+    color: var(--primary-dark);
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid #bae6fd;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .back-btn:hover {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+  }
+
+  .card-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #e2e8f0;
+  }
+
+  /* Callout Boxes */
+  .callout-box {
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.96rem;
+  }
+
+  .callout-amber {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.96rem;
+  }
+
+  .callout-blue {
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.96rem;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin: 15px 0;
+  }
+
+  .mini-tile {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 15px;
+  }
+
+  .mini-tile h4 {
+    color: var(--primary-dark);
+    font-size: 1.02rem;
+    margin-bottom: 6px;
+  }
+
+  /* Custom Clean Tables */
+  .custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 0.94rem;
+  }
+
+  .custom-table th, .custom-table td {
+    border: 1px solid #cbd5e1;
+    padding: 11px 13px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .custom-table th {
+    background-color: #e0f2fe;
+    color: var(--primary-deep);
+    font-weight: 700;
+  }
+
+  .custom-table tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+
+  /* Floating Bottom Navigation */
+  .floating-nav {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: linear-gradient(135deg, #0284c7, #0d9488);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    border: 2px solid #ffffff;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+  }
+
+  .floating-nav:hover {
+    background: #0369a1;
+    transform: translateY(-3px) scale(1.03);
+  }
+
+  /* Top Print Bar */
+  .print-bar {
+    text-align: right;
+    margin-bottom: 16px;
+  }
+
+  .btn-print {
+    background-color: var(--teal);
+    color: white;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(13, 148, 136, 0.25);
+  }
+
+  .btn-print:hover {
+    background-color: #0f766e;
+  }
+
+  @media print {
+    .print-bar, .nav-pills, .back-btn, .floating-nav { display: none !important; }
+    body { background-color: #fff; padding: 0; color: #000; }
+    .concept-card { page-break-inside: avoid; box-shadow: none; border: 1px solid #ddd; border-left: 4px solid #0284c7; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Floating Back to Top Button -->
+<a href="#topIndex" class="floating-nav">
+  <span>🔝</span>
+  <span>Index</span>
+</a>
+
+<div class="container">
+
+  <div class="print-bar">
+    <button class="btn-print" onclick="window.print()">🖨️ Print / Save as PDF</button>
+  </div>
+
+  <header class="hero-card" id="topIndex">
+    <h1>☁️ Chapter 4: Atmosphere — Key Concepts</h1>
+    <p>Essential Highlights, Explanations, and Key Principles Designed to Help Students Understand the Atmosphere with Complete Clarity</p>
+    
+    <div class="index-panel">
+      <div class="index-title">📑 Quick Jump Index:</div>
+      <div class="nav-pills">
+        <a href="#c1">1. Sea of Gases & Importance</a>
+        <a href="#c2">2. Composition & Particulates</a>
+        <a href="#c3">3. Homosphere vs Heterosphere</a>
+        <a href="#c4">4. 5 Thermal Layers</a>
+        <a href="#c5">5. Pressure & Wind Dynamics</a>
+        <a href="#c6">6. Pressure Belts & Coriolis</a>
+        <a href="#c7">7. Planetary, Seasonal & Local Winds</a>
+        <a href="#c8">8. Weather, Climate & Humidity</a>
+        <a href="#c9">9. Clouds & Precipitation Forms</a>
+        <a href="#c10">10. 3 Rainfall Types & Global Trends</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= CONCEPT 1 ================= -->
+  <div class="concept-card" id="c1">
+    <div class="concept-header">
+      <div class="concept-title"><span>🌍 1.</span><span>The Atmosphere: A Sea of Gases & Life Blanket</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p>The <strong>Atmosphere</strong> is a 1,000 km thick envelope of gases surrounding Earth [cite: 12]. In comparison to Earth's volume, it is a very thin protective blanket [cite: 12].</p>
+      
+      <div class="callout-blue">
+        <strong>🏀 NASA Analogy:</strong> If Earth were the size of a basketball, the atmosphere would be like a thin sheet of plastic wrapped around it [cite: 12].
+      </div>
+
+      <p><strong>Why Life Is Impossible Without It:</strong></p>
+      <ul>
+        <li><strong>Life Support:</strong> Provides Oxygen ($O_2$) for animal and human respiration, and Carbon Dioxide ($CO_2$) for plant photosynthesis, producing food nutrients (carbohydrates, proteins, fats) [cite: 12].</li>
+        <li><strong>Radiation Shield:</strong> Blocks harmful solar ultraviolet radiation [cite: 12].</li>
+        <li><strong>Water & Soil Cycles:</strong> Atmospheric winds carry ocean moisture to continents as rain, which weathers rocks into agricultural soils [cite: 12].</li>
+        <li><strong>Sensory & Physical Experience:</strong> Enables sound transmission (music/speech), carries scents, allows birds to soar, kites to fly, and flags to flutter [cite: 12].</li>
+      </ul>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 2 ================= -->
+  <div class="concept-card" id="c2">
+    <div class="concept-header">
+      <div class="concept-title"><span>🧪 2.</span><span>Atmospheric Composition & Particulate Matter</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p>The atmosphere exhibits all properties of gases—it compresses, expands, and has no fixed shape [cite: 12].</p>
+
+      <table class="custom-table">
+        <thead>
+          <tr>
+            <th>Gas / Component</th>
+            <th>Volume Percentage</th>
+            <th>Significance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Nitrogen ($N_2$)</strong></td>
+            <td><strong>78%</strong></td>
+            <td>Dominant gas; controls combustion and aids plant growth indirectly [cite: 12].</td>
+          </tr>
+          <tr>
+            <td><strong>Oxygen ($O_2$)</strong></td>
+            <td><strong>21%</strong></td>
+            <td>Essential for respiration and burning [cite: 12].</td>
+          </tr>
+          <tr>
+            <td><strong>Argon, Neon, etc.</strong></td>
+            <td>~0.93%</td>
+            <td>Inert noble gases [cite: 12].</td>
+          </tr>
+          <tr>
+            <td><strong>Carbon Dioxide ($CO_2$)</strong></td>
+            <td><strong>0.03%</strong></td>
+            <td>Absorbs terrestrial heat and fuels plant photosynthesis [cite: 12].</td>
+          </tr>
+          <tr>
+            <td><strong>Water Vapour</strong></td>
+            <td><strong>~0.4%</strong></td>
+            <td>Concentrated within 6 km of the surface; drives all weather systems and cloud formation [cite: 12].</td>
+          </tr>
+          <tr>
+            <td><strong>Trace Gases</strong></td>
+            <td>Traces</td>
+            <td>Methane, Ammonia, and Ozone ($O_3$) [cite: 12].</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout-amber">
+        <strong>🌫️ Particulates (Solid Dust Particles):</strong>
+        <br>• <strong>Sources:</strong> Natural (sand storms, desert winds, forest fires) and Human (burning petroleum, industrial emissions) [cite: 12].
+        <br>• <strong>Benefits:</strong> Create bright orange sunrises/sunsets and act as nuclei around which raindrops and hailstones form [cite: 12].
+        <br>• <strong>Harm:</strong> Alter temperature/rain patterns, cause breathing ailments, and coat leaves, hindering photosynthesis [cite: 12].
+      </div>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 3 ================= -->
+  <div class="concept-card" id="c3">
+    <div class="concept-header">
+      <div class="concept-title"><span>🧬 3.</span><span>Chemical Division: Homosphere vs. Heterosphere</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p>Based on chemical consistency, the atmosphere is divided into two broad zones [cite: 12]:</p>
+      <div class="grid-2">
+        <div class="mini-tile">
+          <h4 style="color: var(--primary-dark);">Homosphere (0 to 90 km)</h4>
+          <p>Consists of Troposphere, Stratosphere, and Mesosphere [cite: 12]. Characterized by uniform proportions of major gases ($N_2, O_2, 	ext{Argon}, CO_2$) throughout [cite: 12].</p>
+        </div>
+        <div class="mini-tile">
+          <h4 style="color: var(--teal);">Heterosphere (Above 90 km)</h4>
+          <p>Consists of Thermosphere and Exosphere [cite: 12]. Has a non-uniform, layered composition where gases arrange in distinct bands based on molecular weight [cite: 12].</p>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 4 ================= -->
+  <div class="concept-card" id="c4">
+    <div class="concept-header">
+      <div class="concept-title"><span>🪜 4.</span><span>The 5 Thermal Layers of the Atmosphere</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p>Based on density and temperature variations, the atmosphere is arranged into five layers [cite: 12]:</p>
+      <ol>
+        <li>
+          <strong>1. Troposphere (0 to 13 km avg):</strong> Lower layer extending 8 km at the poles and 18 km at the Equator (due to strong convectional currents) [cite: 12]. Contains 75% of total gaseous mass and almost all dust and moisture [cite: 12]. All weather phenomena (clouds, rainfall, cyclones) occur here [cite: 12]. Temperature falls with height at the <strong>Normal Lapse Rate</strong> ($6.5^\circ	ext{C}$ per 1,000 m) [cite: 12].
+        </li>
+        <li>
+          <strong>2. Stratosphere (Up to 50 km):</strong> Cloud-free and devoid of weather turbulence, making it <strong>ideal for flying jet aircraft</strong> [cite: 12]. Contains the <strong>Ozone Layer ($O_3$)</strong> which absorbs ultraviolet radiation [cite: 12]. Temperature increases with height [cite: 12].
+        </li>
+        <li>
+          <strong>3. Mesosphere (Up to 80 km):</strong> Coldest layer where <strong>meteorites burn up</strong> due to friction upon entering from space [cite: 12]. Temperature decreases with altitude [cite: 12].
+        </li>
+        <li>
+          <strong>4. Thermosphere / Ionosphere (Up to 400 km):</strong> Contains electrically charged ions that reflect radio waves back to Earth for wireless communication [cite: 12]. Temperature rises rapidly with height [cite: 12].
+        </li>
+        <li>
+          <strong>5. Exosphere (Above 400 km):</strong> Rarefied outermost layer gradually merging into interplanetary space [cite: 12]. Very little is known about it [cite: 12].
+        </li>
+      </ol>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 5 ================= -->
+  <div class="concept-card" id="c5">
+    <div class="concept-header">
+      <div class="concept-title"><span>⚖️ 5.</span><span>Air Pressure & The Secret of Wind Movement</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p><strong>Air Pressure:</strong> The pushing force exerted in all directions by colliding gas molecules pulled toward the ground by gravity [cite: 12].</p>
+
+      <div class="callout-box">
+        <strong>The Inverse Temperature-Pressure Rule:</strong><br>
+        • <strong>Hot Air Rises &rarr; Low Pressure:</strong> Heating energizes air molecules; they expand, become lighter, and ascend, leaving fewer molecules at the surface [cite: 12].<br>
+        • <strong>Cool Air Sinks &rarr; High Pressure:</strong> Cooling slows molecules down; they contract, become dense, and sink toward the ground, increasing surface pressure [cite: 12].<br>
+        • <strong>Wind Rule:</strong> Air always moves horizontally from <strong>High Pressure Areas to Low Pressure Areas</strong> [cite: 12].
+      </div>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 6 ================= -->
+  <div class="concept-card" id="c6">
+    <div class="concept-header">
+      <div class="concept-title"><span>🌐 6.</span><span>Pressure Belts & The Coriolis Effect</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p>Unequal solar heating across latitudes creates four global pressure belts [cite: 12]:</p>
+      <ul>
+        <li><strong>Equatorial Low Pressure Belt (ITCZ):</strong> Intense year-round heat causes air to rise continuously, creating an equatorial low-pressure trough [cite: 12].</li>
+        <li><strong>Sub-Tropical High Pressure Belts ($30^\circ	ext{ N \& S}$):</strong> Descending, cooled upper air sinks back toward Earth [cite: 12].</li>
+        <li><strong>Sub-Polar Low Pressure Belts ($60^\circ	ext{ N \& S}$):</strong> Zone where cold polar air meets warm sub-tropical air, forcing air upward [cite: 12].</li>
+        <li><strong>Polar High Pressure Belts ($90^\circ	ext{ N \& S}$):</strong> Freezing cold causes dense air to sink continuously [cite: 12].</li>
+      </ul>
+
+      <div class="callout-blue">
+        <strong>🌀 Coriolis Effect:</strong> Due to Earth's west-to-east rotation on its axis, moving air is deflected to the <strong>right</strong> in the Northern Hemisphere and to the <strong>left</strong> in the Southern Hemisphere [cite: 12]. It is zero at the Equator and maximum at the Poles [cite: 12].
+      </div>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 7 ================= -->
+  <div class="concept-card" id="c7">
+    <div class="concept-header">
+      <div class="concept-title"><span>💨 7.</span><span>Classification of Winds: Planetary, Seasonal & Local</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p><strong>A. Planetary Winds (Permanent Year-Round Winds):</strong></p>
+      <ul>
+        <li><strong>Trade Winds (Tropics):</strong> Blow from Sub-Tropical High toward Equatorial Low (North-East trades in North; South-East trades in South) [cite: 12].</li>
+        <li><strong>Westerlies (Temperate Belt):</strong> Blow from Sub-Tropical High toward Sub-Polar Low (West to East) [cite: 12].</li>
+        <li><strong>Polar Easterlies (Polar Belt):</strong> Cold winds blowing from Polar High toward Sub-Polar Low (East to West) [cite: 12].</li>
+      </ul>
+
+      <p><strong>B. Seasonal Winds (Monsoons):</strong></p>
+      <p>From Arabic <em>'Mausam'</em> (season) [cite: 12]. Caused by differential heating of land and sea [cite: 12]. In summer, low pressure over NW India pulls South-East trades across the Equator, deflecting into the <strong>South-West Monsoon</strong> [cite: 12]. In winter, reversal creates the <strong>North-East Monsoon</strong> [cite: 12].</p>
+
+      <p><strong>C. Local Winds (Hot & Cold):</strong></p>
+      <div class="grid-2">
+        <div class="mini-tile">
+          <h4 style="color: #b45309;">🔥 Hot Local Winds</h4>
+          <ul>
+            <li><strong>Chinook ("Snow Eater"):</strong> Descends Rockies (USA/Canada); clears snow for winter pasture [cite: 12].</li>
+            <li><strong>Foehn:</strong> Alps (Europe); ripens grapes early [cite: 12].</li>
+            <li><strong>Loo:</strong> Northern Plains of India (May/June); causes heatstroke [cite: 12].</li>
+            <li><strong>Simoon:</strong> Arabian Desert | <strong>Yoma:</strong> Japan | <strong>Norwester:</strong> New Zealand [cite: 12].</li>
+          </ul>
+        </div>
+        <div class="mini-tile">
+          <h4 style="color: var(--primary-dark);">❄️ Cold Local Winds</h4>
+          <ul>
+            <li><strong>Mistral:</strong> Cold, dry wind from Alps over France to Mediterranean Sea [cite: 12].</li>
+            <li><strong>Puna:</strong> Cold wind in the Andes Mountains (South America) [cite: 12].</li>
+            <li><strong>Pampero:</strong> Polar gale sweeping over South American Pampas grasslands [cite: 12].</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 8 ================= -->
+  <div class="concept-card" id="c8">
+    <div class="concept-header">
+      <div class="concept-title"><span>🌡️ 8.</span><span>Weather, Climate & Relative Humidity</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <div class="grid-2">
+        <div class="mini-tile">
+          <h4>🌤️ Weather</h4>
+          <p>Atmospheric condition of a localized place over a short period (hours, days, up to 10 days) [cite: 12]. Changes rapidly [cite: 12].</p>
+        </div>
+        <div class="mini-tile">
+          <h4>🌏 Climate</h4>
+          <p>Average atmospheric condition of a large area recorded over decades (30+ years) [cite: 12]. Stable and predictable [cite: 12].</p>
+        </div>
+      </div>
+
+      <p><strong>5 Elements of Weather/Climate:</strong> Temperature, Air Pressure, Wind, Humidity, Precipitation [cite: 12].</p>
+
+      <div class="callout-box">
+        <strong>💧 Relative Humidity:</strong> Ratio of actual moisture in the air to maximum moisture capacity at that temperature, expressed as a percentage [cite: 12].<br>
+        • <strong>Dew Point / Saturation Level:</strong> When Relative Humidity hits 100%, excess moisture condenses [cite: 12]. Measured with a <strong>Hygrometer</strong> [cite: 12].
+      </div>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 9 ================= -->
+  <div class="concept-card" id="c9">
+    <div class="concept-header">
+      <div class="concept-title"><span>🌧️ 9.</span><span>Forms of Condensation & Precipitation</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <p><strong>A. Condensation Forms (Gas to Liquid/Solid):</strong></p>
+      <ul>
+        <li><strong>Dew:</strong> Moisture condensing directly onto cold surface objects like grass and leaves [cite: 12].</li>
+        <li><strong>Fog:</strong> Water droplets condensing and remaining suspended near ground level [cite: 12].</li>
+        <li><strong>Clouds:</strong> Billions of droplets/ice crystals condensing around dust particulates at higher altitudes [cite: 12].
+          <br><em>Main Types:</em> <strong>Cirrus</strong> (high level), <strong>Cumulus</strong> (middle level), <strong>Stratus</strong> (lower layered), <strong>Nimbus</strong> (rain-bearing vertical clouds) [cite: 12].
+        </li>
+      </ul>
+
+      <p><strong>B. Precipitation Forms (Falling to Earth):</strong></p>
+      <ul>
+        <li><strong>Rainfall:</strong> Liquid water drops falling from clouds [cite: 12].</li>
+        <li><strong>Snowfall:</strong> Sub-freezing condensation falling as white ice flakes [cite: 12].</li>
+        <li><strong>Sleet:</strong> Frozen raindrops falling through a cold sub-freezing layer near the ground [cite: 12].</li>
+        <li><strong>Hailstones:</strong> Solid ice balls formed by strong vertical updrafts repeatedly carrying ice crystals into freezing altitudes [cite: 12].</li>
+      </ul>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+  <!-- ================= CONCEPT 10 ================= -->
+  <div class="concept-card" id="c10">
+    <div class="concept-header">
+      <div class="concept-title"><span>⛈️ 10.</span><span>The 3 Types of Rainfall & Global Distribution</span></div>
+      <a href="#topIndex" class="back-btn">⬆ Index</a>
+    </div>
+    <div class="content-body">
+      <ol>
+        <li>
+          <strong>1. Convectional Rainfall:</strong> Scorching surface heat forces warm, moist air to rise, expand, cool, and condense into short, heavy afternoon showers with thunder/lightning (common in equatorial zones and summer continental interiors) [cite: 12].
+        </li>
+        <li>
+          <strong>2. Orographic (Relief) Rainfall:</strong> From Greek <em>'Oros'</em> (mountain) [cite: 12]. Moist winds are forced upward by a mountain range; heavy rain falls on the <strong>Windward slope</strong>, while the dry descending air leaves a <strong>Rain Shadow Region</strong> on the <strong>Leeward slope</strong> (e.g., Western Ghats & Deccan Plateau) [cite: 12].
+        </li>
+        <li>
+          <strong>3. Cyclonic Rainfall:</strong> Caused by cyclonic vortex circulations (Greek <em>'Kyklon'</em> meaning revolving) [cite: 12]. Tropical cyclones develop over warm seas ($26^\circ	ext{C}$ to $27^\circ	ext{C}$); temperate cyclones develop along fronts where dense cold air forces warm light air upward [cite: 12].
+        </li>
+      </ol>
+
+      <div class="callout-box">
+        <strong>Global Rainfall Patterns:</strong>
+        <br>• $10^\circ–30^\circ	ext{ N \& S}$ (Trade Winds): Rainfall is heavier on Eastern coasts, decreasing westward [cite: 12].
+        <br>• $40^\circ–60^\circ	ext{ N \& S}$ (Westerlies): Rainfall is heavier on Western coasts, decreasing eastward [cite: 12].
+        <br>• Equatorial low-pressure zones receive far more rain than dry sub-tropical high-pressure belts [cite: 12].
+        <br>• Oceans receive more total precipitation than land continents [cite: 12].
+      </div>
+    </div>
+    <div class="card-footer"><a href="#topIndex" class="back-btn">⬆ Index</a></div>
+  </div>
+
+</div>
+
+</body>
+</html>
